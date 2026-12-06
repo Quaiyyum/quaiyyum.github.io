@@ -84,18 +84,8 @@
           </div>
         </article>
 
-        <article class="card project" data-track="data">
-          <div class="placeholder" aria-hidden="true"><span>Microsoft Fabric</span></div>
-          <div class="body">
-            <p class="tags"><span>Fabric</span><span>Lakehouse</span><span>Semantic model</span><span class="wip">In progress</span></p>
-            <h3>SPMS analytics platform</h3>
-            <p>A Microsoft Fabric build around a simulated spare-parts business: install base, purchase orders and BoQ plans, repair flows and an AI-ready semantic model with a data agent. The goal is to use every Fabric item type in the DP-600 study guide.</p>
-            <p class="links muted">Repository coming soon</p>
-          </div>
-        </article>
-
         <article class="card project" data-track="automation">
-          <div class="placeholder flow" aria-hidden="true"><span>PDF → LLM → review → Power BI</span></div>
+          <img src="assets/img/document_intake_dashboard.png" alt="Power BI page showing documents received per week, documents by status, average turnaround and share sent to review" loading="lazy">
           <div class="body">
             <p class="tags"><span>Python</span><span>LLM</span><span>SQLite</span><span>Power BI</span></p>
             <h3>AI document intake</h3>
@@ -105,7 +95,7 @@
         </article>
 
         <article class="card project" data-track="automation">
-          <div class="placeholder rag" aria-hidden="true"><span>Question → rule + citation</span></div>
+          <img src="assets/img/rules_assistant_ui.png" alt="The assistant answering a vehicle rules question with the cited rule and its sources" loading="lazy">
           <div class="body">
             <p class="tags"><span>Python</span><span>RAG</span><span>Chroma</span><span>Streamlit</span></p>
             <h3>Business rules assistant</h3>
@@ -115,12 +105,42 @@
         </article>
 
         <article class="card project" data-track="ml">
-          <div class="placeholder ml" aria-hidden="true"><span>79.9% top-1 on 16 classes</span></div>
+          <img src="assets/img/petri_results.svg" alt="Bar chart: validation accuracy rises from 47.3% for a CNN from scratch to 79.9% for an SVM on fine-tuned embeddings" loading="lazy">
           <div class="body">
             <p class="tags"><span>PyTorch</span><span>EfficientNetV2</span><span>scikit-learn</span></p>
             <h3>Petri-dish colony classification</h3>
             <p>Compared a residual CNN trained from scratch with transfer learning, resolution and preprocessing changes, and domain-specific pretraining. An SVM on embeddings from the fine-tuned backbone beat end-to-end fine-tuning by 7.8 points.</p>
             <p class="links"><a href="https://github.com/Quaiyyum/petri-dish-colony-classification">Code and report</a></p>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subhead">In progress</h3>
+      <div class="grid three projects">
+        <article class="card project small" data-track="data">
+          <div class="body">
+            <p class="tags"><span>Fabric</span><span>Lakehouse</span><span>Semantic model</span><span class="wip">In progress</span></p>
+            <h3>SPMS analytics platform</h3>
+            <p>A Microsoft Fabric build around a simulated spare-parts business: install base, purchase orders and BoQ plans, repair flows and an AI-ready semantic model with a data agent. The goal is to use every Fabric item type in the DP-600 study guide.</p>
+            <p class="links muted">Repository coming soon</p>
+          </div>
+        </article>
+
+        <article class="card project small" data-track="automation">
+          <div class="body">
+            <p class="tags"><span>Power Automate</span><span>AI</span><span>Power BI</span><span>Fabric</span><span class="wip">In progress</span></p>
+            <h3>Survey intake and reporting automation</h3>
+            <p>A workplace project at a New Zealand finance company. Power Automate and AI flows take in survey responses, structure them and feed reporting, with Power BI dashboards in Microsoft Fabric replacing manual collation.</p>
+            <p class="links muted">Workplace project, details shared in interview</p>
+          </div>
+        </article>
+
+        <article class="card project small" data-track="automation">
+          <div class="body">
+            <p class="tags"><span>Python</span><span>Postgres</span><span>n8n</span><span>Metabase</span><span class="wip">Planned</span></p>
+            <h3>Open-stack intake and reporting</h3>
+            <p>After delivering the intake and reporting pattern on the Microsoft stack at work, I'm rebuilding it on open-source tools: Python for extraction, Postgres for storage, n8n for the flows and Metabase for dashboards. Same pattern, no vendor lock-in.</p>
+            <p class="links muted">Repository coming soon</p>
           </div>
         </article>
       </div>
@@ -204,6 +224,8 @@
       c.classList.add('active');
       const f = c.dataset.filter;
       cards.forEach(card => { card.hidden = !(f === 'all' || card.dataset.track === f); });
+      const sub = document.querySelector('.subhead');
+      sub.hidden = ![...document.querySelectorAll('.project.small')].some(c => !c.hidden);
     }));
   </script>
 </body>

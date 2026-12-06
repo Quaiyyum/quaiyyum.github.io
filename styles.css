@@ -104,3 +104,10 @@ h3 { font-size: 1.125rem; }
   .nav nav { display: none; }
   section, section.wrap { padding-top: 56px; padding-bottom: 56px; }
 }
+
+/* in-progress row */
+.subhead { margin: 48px 0 16px; font-size: 1.25rem; color: var(--muted); }
+.project.small .body > p { font-size: 0.95rem; }
+.project.small .body { padding: 22px; }
+.grid.three.projects { align-items: stretch; }
+.subhead[hidden] { display: none; }

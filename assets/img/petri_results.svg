@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="1200" height="600" fill="#f4f7fb"/>
+<text x="60" y="62" font-size="30" font-weight="700" fill="#142033">Validation accuracy by approach</text>
+<text x="60" y="96" font-size="20" fill="#5a6678">16-class petri-dish colony images, top-1</text>
+<text x="410" y="178.0" font-size="20" text-anchor="end" fill="#142033">CNN from scratch (residual)</text>
+<rect x="430" y="140" width="316.8" height="62" rx="6" fill="#9db7d3"/>
+<text x="758.8" y="179.0" font-size="22" font-weight="700" fill="#5a6678">47.3%</text>
+<text x="410" y="266.0" font-size="20" text-anchor="end" fill="#142033">EfficientNetV2-M, 224px</text>
+<rect x="430" y="228" width="426.7" height="62" rx="6" fill="#9db7d3"/>
+<text x="868.7" y="267.0" font-size="22" font-weight="700" fill="#5a6678">63.7%</text>
+<text x="410" y="354.0" font-size="20" text-anchor="end" fill="#142033">BioMedCLIP ViT-B/16</text>
+<rect x="430" y="316" width="463.1" height="62" rx="6" fill="#9db7d3"/>
+<text x="905.1" y="355.0" font-size="22" font-weight="700" fill="#5a6678">69.1%</text>
+<text x="410" y="442.0" font-size="20" text-anchor="end" fill="#142033">EfficientNetV2-M, 384px + CLAHE</text>
+<rect x="430" y="404" width="483.1" height="62" rx="6" fill="#9db7d3"/>
+<text x="925.1" y="443.0" font-size="22" font-weight="700" fill="#5a6678">72.1%</text>
+<text x="410" y="530.0" font-size="20" text-anchor="end" fill="#142033" font-weight="700">Fine-tuned embeddings + SVM</text>
+<rect x="430" y="492" width="535.1" height="62" rx="6" fill="#0f4c81"/>
+<text x="977.1" y="531.0" font-size="22" font-weight="700" fill="#0f4c81">79.9%</text>
+</svg>
