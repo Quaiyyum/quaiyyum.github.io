@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saleh Quaiyyum | Data analytics, automation and program delivery</title>
+  <meta name="description" content="Saleh Quaiyyum: data analyst and delivery lead in Hamilton, New Zealand. 18 years at Huawei and Nokia, now building Power BI, Microsoft Fabric, Python and automation projects.">
+  <meta property="og:title" content="Saleh Quaiyyum">
+  <meta property="og:description" content="Data analytics, automation and program delivery. Hamilton, New Zealand.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/spms_kpi_dashboard.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f4c81'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'>SQ</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Saleh Quaiyyum</a>
+      <nav>
+        <a href="#tracks">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Hamilton, New Zealand</p>
+      <h1>I turn 18 years of telecom operations into data products people use.</h1>
+      <p class="lead">Data analyst and delivery lead. I ran network programs worth $100M+ for Huawei and Nokia across Asia Pacific. Today I build Power BI and Microsoft Fabric models, Python pipelines and practical automation, and I study for a Master of IT at the University of Waikato.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn" href="https://www.linkedin.com/in/salehquaiyyum/" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Quaiyyum" rel="noopener">GitHub</a>
+      </div>
+      <ul class="stats">
+        <li><strong>18 yrs</strong><span>Huawei and Nokia, APAC</span></li>
+        <li><strong>$150M+</strong><span>largest program led</span></li>
+        <li><strong>72M</strong><span>subscribers migrated to cloud core</span></li>
+        <li><strong>$200M+/yr</strong><span>spare-parts portfolio managed</span></li>
+      </ul>
+    </section>
+
+    <section id="tracks" class="band">
+      <div class="wrap">
+        <h2>What I work on</h2>
+        <div class="grid three">
+          <article class="card track">
+            <h3>Data analytics</h3>
+            <p>Power BI, DAX and Microsoft Fabric. Semantic models and dashboards built on real operational processes, from inventory turnover to SLA tracking. Preparing for DP-600.</p>
+          </article>
+          <article class="card track">
+            <h3>Automation and AI</h3>
+            <p>Power Automate flows, LLM document extraction and retrieval assistants, with evidence, confidence scores and a person in the loop where it matters.</p>
+          </article>
+          <article class="card track">
+            <h3>Program delivery</h3>
+            <p>End-to-end ownership of contracts, cost, margin and customer relationships on multi-country network programs, with teams of 80+ people.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="data">Data analytics</button>
+        <button class="chip" data-filter="automation">Automation and AI</button>
+        <button class="chip" data-filter="ml">Machine learning</button>
+      </div>
+
+      <div class="grid two projects">
+        <article class="card project" data-track="data">
+          <img src="assets/img/spms_kpi_dashboard.png" alt="SPMS spare-parts KPI dashboard with success rate and inventory turnover" loading="lazy">
+          <div class="body">
+            <p class="tags"><span>Excel</span><span>Power BI</span><span>DAX</span></p>
+            <h3>Telecom inventory analytics</h3>
+            <p>Two end-to-end models of the inventory behind a mobile network: a regional spare-parts service for 17 operators across 7 market units, and materials for a 1,000-site rollout. Built in Excel with live-formula KPIs, then rebuilt in Power BI with a semantic model and DAX measures.</p>
+            <p class="links"><a href="https://github.com/Quaiyyum/telecom-inventory-analytics-excel">Code and workbooks</a></p>
+          </div>
+        </article>
+
+        <article class="card project" data-track="data">
+          <div class="placeholder" aria-hidden="true"><span>Microsoft Fabric</span></div>
+          <div class="body">
+            <p class="tags"><span>Fabric</span><span>Lakehouse</span><span>Semantic model</span><span class="wip">In progress</span></p>
+            <h3>SPMS analytics platform</h3>
+            <p>A Microsoft Fabric build around a simulated spare-parts business: install base, purchase orders and BoQ plans, repair flows and an AI-ready semantic model with a data agent. The goal is to use every Fabric item type in the DP-600 study guide.</p>
+            <p class="links muted">Repository coming soon</p>
+          </div>
+        </article>
+
+        <article class="card project" data-track="automation">
+          <div class="placeholder flow" aria-hidden="true"><span>PDF → LLM → review → Power BI</span></div>
+          <div class="body">
+            <p class="tags"><span>Python</span><span>LLM</span><span>SQLite</span><span>Power BI</span></p>
+            <h3>AI document intake</h3>
+            <p>Reads semi-structured PDFs with an LLM, puts each field next to its evidence quote, scores confidence with rules rather than the model's own word, and sends doubtful fields to a person. A status table feeds a Power BI dashboard. The fields live in YAML, so one config change points it at a new document type.</p>
+            <p class="links"><a href="https://github.com/Quaiyyum/ai-document-intake">Code</a></p>
+          </div>
+        </article>
+
+        <article class="card project" data-track="automation">
+          <div class="placeholder rag" aria-hidden="true"><span>Question → rule + citation</span></div>
+          <div class="body">
+            <p class="tags"><span>Python</span><span>RAG</span><span>Chroma</span><span>Streamlit</span></p>
+            <h3>Business rules assistant</h3>
+            <p>Answers workshop questions about NZ vehicle modification and loading rules, citing the rule or page each answer comes from. Rules are version-controlled YAML, staff corrections feed back in without retraining, and an evaluation set was written before any retrieval code.</p>
+            <p class="links"><a href="https://github.com/Quaiyyum/business-rules-assistant">Code</a></p>
+          </div>
+        </article>
+
+        <article class="card project" data-track="ml">
+          <div class="placeholder ml" aria-hidden="true"><span>79.9% top-1 on 16 classes</span></div>
+          <div class="body">
+            <p class="tags"><span>PyTorch</span><span>EfficientNetV2</span><span>scikit-learn</span></p>
+            <h3>Petri-dish colony classification</h3>
+            <p>Compared a residual CNN trained from scratch with transfer learning, resolution and preprocessing changes, and domain-specific pretraining. An SVM on embeddings from the fine-tuned backbone beat end-to-end fine-tuning by 7.8 points.</p>
+            <p class="links"><a href="https://github.com/Quaiyyum/petri-dish-colony-classification">Code and report</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="band">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">2026 to now</p>
+            <h3>AI Automation, Power BI and Data Intern · Plus Finance, New Zealand</h3>
+            <p>Power Automate and AI flows for survey intake and reporting, Power BI dashboards in Microsoft Fabric, and support for a Salesforce to LoanEngine data migration.</p>
+          </li>
+          <li>
+            <p class="when">2024 to 2026</p>
+            <h3>TSS Portfolio Manager, APAC · Nokia</h3>
+            <p>Technical support business delivery from Bangladesh to New Zealand. Built the regional Power BI reporting, kept SLA fulfilment above 95%, and fault-pattern analysis contributed to $10M+ in regional cost reduction.</p>
+          </li>
+          <li>
+            <p class="when">2018 to 2024</p>
+            <h3>Customer Delivery Manager · Nokia</h3>
+            <p>Business owner for RAN and cloud core accounts. Led a 72M-subscriber cloud core migration (31M in a single night) and a $100M+, 1,500-site RAN swap through COVID. Raised customer satisfaction from 76 to 90.</p>
+          </li>
+          <li>
+            <p class="when">2013 to 2018</p>
+            <h3>Delivery Head and Program Manager · Huawei</h3>
+            <p>Owned fulfilment, cost and margin for a major operator account. Led a $150M+ merger program with 50+ stakeholder groups, a $50M+ 4G rollout and a $35M+ charging-system migration. #1 in Bangladesh on revenue KPI in 2017.</p>
+          </li>
+          <li>
+            <p class="when">2007 to 2013</p>
+            <h3>Core Network Engineer to Maintenance Manager · Huawei</h3>
+            <p>Core network projects and live-network operations, then a ~$7M/year maintenance contract across every network domain with 1,100+ SLA tickets a year.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="education" class="wrap">
+      <h2>Education and certification</h2>
+      <div class="grid two">
+        <div>
+          <ul class="plain">
+            <li><strong>Master of Information Technology</strong><span>University of Waikato, current</span></li>
+            <li><strong>MBA, Finance</strong><span>IBA, University of Dhaka</span></li>
+            <li><strong>B.Sc. Electrical and Electronic Engineering</strong><span>Islamic University of Technology</span></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="plain">
+            <li><strong>Microsoft DP-600, Fabric Analytics Engineer</strong><span>in preparation</span></li>
+            <li><strong>Huawei Project Management, Level 4</strong><span>certified</span></li>
+            <li><strong>Nokia Customer Delivery Manager</strong><span>certified</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="band">
+      <div class="wrap contact">
+        <h2>Get in touch</h2>
+        <p>I'm open to data analyst, Power Platform and delivery roles in New Zealand. The best way to reach me is on LinkedIn.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://www.linkedin.com/in/salehquaiyyum/" rel="noopener">Message me on LinkedIn</a>
+          <a class="btn" href="https://github.com/Quaiyyum" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="yr">2026</span> Saleh Quaiyyum · Hamilton, New Zealand</p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    const chips = document.querySelectorAll('.chip');
+    const cards = document.querySelectorAll('.project');
+    chips.forEach(c => c.addEventListener('click', () => {
+      chips.forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+      const f = c.dataset.filter;
+      cards.forEach(card => { card.hidden = !(f === 'all' || card.dataset.track === f); });
+    }));
+  </script>
+</body>
+</html>
